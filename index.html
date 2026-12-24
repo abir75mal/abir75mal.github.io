@@ -1,12 +1,175 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abir Malina | Portfolio</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080f1f" />
+    <meta
+      name="description"
+      content="Abir Malina, radar systems engineer specializing in RF technology, electronics, and system reliability."
+    />
+    <meta property="og:title" content="Abir Malina | Radar Systems Engineer" />
+    <meta
+      property="og:description"
+      content="Radar systems, RF engineering, and electronics portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://abir75mal.github.io/" />
+    <title>Abir Malina | Radar Systems Engineer</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script type="module" src="assets/js/main.js"></script>
   </head>
   <body>
-    <h1>Abir Malina</h1>
-    <p>Radar Systems Engineer</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Abir Malina, home"
+          ><span class="brand-mark" aria-hidden="true">A<span>.</span></span
+          ><span>ABIR MALINA</span></a
+        ><button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a><a href="#experience">Experience</a
+          ><a href="#expertise">Expertise</a><a href="#projects">Projects</a
+          ><a href="#education">Education</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="status-dot"></span> ENGINEERING PRECISION. REAL-WORLD
+              IMPACT.
+            </div>
+            <p class="hero-intro">Hello, I'm</p>
+            <h1 id="hero-title">
+              Abir <span class="gradient-text">Malina.</span>
+            </h1>
+            <p class="hero-role">Radar Systems Engineer</p>
+            <p class="hero-description" id="hero-description">
+              Building reliability into complex radar and RF systems through
+              rigorous engineering, testing, and problem-solving.
+            </p>
+            <div class="button-row">
+              <a class="button button-primary" href="#experience"
+                >Explore my work <span aria-hidden="true">↗</span></a
+              ><a
+                class="button button-outline"
+                id="resume-link"
+                href="assets/resume/Abir_Malina_Resume.pdf"
+                download
+                >↓ Download resume</a
+              >
+            </div>
+            <div class="hero-tags">
+              <span>RADAR SYSTEMS</span><span>RF ENGINEERING</span
+              ><span>HARDWARE VALIDATION</span>
+            </div>
+          </div>
+          <div class="radar-panel" aria-hidden="true">
+            <div class="radar-grid">
+              <div class="radar-circle c1"></div>
+              <div class="radar-circle c2"></div>
+              <div class="radar-circle c3"></div>
+              <div class="radar-sweep"></div>
+              <div class="radar-center"></div>
+              <div class="radar-ping p1"></div>
+              <div class="radar-ping p2"></div>
+            </div>
+            <div class="panel-top">
+              <span class="signal">●</span> SYSTEMS / ENGINEERING
+              <span>01</span>
+            </div>
+            <div class="panel-bottom">
+              <span>RF · SIGNAL · SYSTEM</span><span>● OPERATIONAL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="about">
+        <div class="container narrow">
+          <div class="section-heading">
+            <span class="section-index">01 / ABOUT</span>
+            <h2>
+              Engineering with <span class="gradient-text">purpose.</span>
+            </h2>
+          </div>
+          <p class="lead" id="about-text"></p>
+        </div>
+      </section>
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">02 / EXPERIENCE</span>
+            <h2>Professional <span class="gradient-text">journey.</span></h2>
+            <p>
+              From RF systems maintenance to research and advanced radar
+              engineering.
+            </p>
+          </div>
+          <div id="experience-list" class="timeline"></div>
+        </div>
+      </section>
+      <section class="section" id="expertise">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">03 / EXPERTISE</span>
+            <h2>Technical <span class="gradient-text">capabilities.</span></h2>
+          </div>
+          <div id="skills-list" class="card-grid"></div>
+        </div>
+      </section>
+      <section class="section section-alt" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">04 / PROJECTS</span>
+            <h2>Selected <span class="gradient-text">work.</span></h2>
+            <p>
+              Representative academic and engineering work. Confidential defense
+              projects are not disclosed.
+            </p>
+          </div>
+          <div id="projects-list" class="project-grid"></div>
+        </div>
+      </section>
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-index">05 / EDUCATION</span>
+            <h2>Academic <span class="gradient-text">foundation.</span></h2>
+          </div>
+          <div id="education-list" class="education-grid"></div>
+        </div>
+      </section>
+      <section class="section section-alt contact-section" id="contact">
+        <div class="container narrow">
+          <div class="section-heading centered">
+            <span class="section-index">06 / CONTACT</span>
+            <h2>Let's <span class="gradient-text">connect.</span></h2>
+            <p>
+              Interested in radar, RF engineering, electronics, or technical
+              collaboration? Get in touch.
+            </p>
+          </div>
+          <div id="contact-links" class="button-row centered"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Abir Malina. All rights reserved.</span
+        ><a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
   </body>
 </html>
